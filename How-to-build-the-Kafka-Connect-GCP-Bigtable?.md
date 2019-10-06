@@ -4,3 +4,4 @@ This is maven project. To create an [uber](https://maven.apache.org/plugins/mave
 
 check the target folder to `kafka-connect-gcp-bigtable-version-shaded.jar`
 
+![](https://github.com/sanjuthomas/training-artifacts/blob/master/gcp/build.png)
