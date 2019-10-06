@@ -4,7 +4,7 @@ This is my humble attempt to document the steps involved in -
 2. [How to create a GCP Bigtable instance?](https://github.com/sanjuthomas/kafka-connect-gcp-bigtable/wiki/How-to-create-GCP-Bigtable-instance%3F)
 3. [How to create a GCP Bigtable table?](https://github.com/sanjuthomas/kafka-connect-gcp-bigtable/wiki/How-to-create-a-GCP-Bigtable-table%3F)
 4. [How to create a GCP Service Account?](https://github.com/sanjuthomas/kafka-connect-gcp-bigtable/wiki/How-to-create-a-GCP-Service-Account%3F)
-5. How to create a GCP Service Account key file?
+5. [How to create a GCP Service Account key file?](https://github.com/sanjuthomas/kafka-connect-gcp-bigtable/wiki/How-to-create-a-GCP-Service-Account-key-file%3F)
 6. [Kafka Connect GCP Bigtable sink configurations.](https://github.com/sanjuthomas/kafka-connect-gcp-bigtable/wiki/Kafka-Connect-GCP-Bigtable-sink-configurations)
 7. How to deploy the Kafka Connect GCP Bigtable and verify the deployment?
 8. How to open the cloud shell for a GCP Bigtable instance?
