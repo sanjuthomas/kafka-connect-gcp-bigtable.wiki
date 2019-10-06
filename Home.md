@@ -5,11 +5,12 @@ This is my humble attempt to document the steps involved in -
 3. [How to create a GCP Bigtable table?](https://github.com/sanjuthomas/kafka-connect-gcp-bigtable/wiki/How-to-create-a-GCP-Bigtable-table%3F)
 4. How to create a GCP Service Account?
 5. How to create a GCP Service Account key file?
-6. How to deploy the Kafka Connect GCP Bigtable and verify the deployment?
-7. How to open the cloud shell for a GCP Bigtable instance?
-8. How to list all tables in GCP BigTable instance?
-9. How to query the GCP Bigtable table using the terminal?
-10. How to delete a GCP Bigtable table?
+6. Kafka Connect GCP Bigtable sink configurations.
+7. How to deploy the Kafka Connect GCP Bigtable and verify the deployment?
+8. How to open the cloud shell for a GCP Bigtable instance?
+9. How to list all tables in GCP BigTable instance?
+10. How to query the GCP Bigtable table using the terminal?
+11. How to delete a GCP Bigtable table?
 
 
 
