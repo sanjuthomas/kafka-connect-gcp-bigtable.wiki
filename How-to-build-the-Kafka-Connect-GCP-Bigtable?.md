@@ -2,5 +2,5 @@ This is maven project. To create an [uber](https://maven.apache.org/plugins/mave
 
 `mvn clean install`
 
-check the target folder to `kafka-connect-gcp-bigtable-version-SNAPSHOT-shaded.jar`
+check the target folder to `kafka-connect-gcp-bigtable-version-shaded.jar`
 
