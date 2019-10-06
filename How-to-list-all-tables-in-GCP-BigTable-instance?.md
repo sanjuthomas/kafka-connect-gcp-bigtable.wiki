@@ -1,0 +1,1 @@
+![](https://github.com/sanjuthomas/training-artifacts/blob/master/gcp/list-table.png)
