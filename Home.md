@@ -13,7 +13,7 @@ This is my humble attempt to document the steps involved in -
 11. [How to query the GCP Bigtable table using the terminal?](https://github.com/sanjuthomas/kafka-connect-gcp-bigtable/wiki/How-to-query-the-GCP-Bigtable-table-using-the-terminal%3F)
 12. [How to delete a GCP Bigtable table?](https://github.com/sanjuthomas/kafka-connect-gcp-bigtable/wiki/How-to-delete-a-GCP-Bigtable-table%3F)
 13. [How to start the Kafka Sink Connect GCP Bigtable?](https://github.com/sanjuthomas/kafka-connect-gcp-bigtable/wiki/How-to-start-the-Kafka-Sink-Connect-GCP-Bigtable%3F) 
-
+14. [How to produce test messages?](https://github.com/sanjuthomas/kafka-connect-gcp-bigtable/wiki/How-to-produce-test-messages%3F)
 
 
 
