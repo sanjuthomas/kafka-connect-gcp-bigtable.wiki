@@ -24,3 +24,8 @@ Caused by: com.google.api.gax.rpc.PermissionDeniedException: io.grpc.StatusRunti
 Caused by: io.grpc.StatusRuntimeException: PERMISSION_DENIED: Access denied. Missing IAM permission: bigtable.tables.mutateRows.
 	at io.grpc.Status.asRuntimeException(Status.java:533)
 	... 24 more
+
+Make sure you have given the right permissions to the service account. 
+![](https://github.com/sanjuthomas/training-artifacts/blob/master/gcp/service-account-permission.png)
+
+
