@@ -6,6 +6,8 @@ Copy the [bigtable-sink.properties](https://github.com/sanjuthomas/kafka-connect
 
 Copy the topic config file(s) to kafka_home/config folder. Example topic config file can be found [here.](https://github.com/sanjuthomas/kafka-connect-gcp-bigtable/blob/master/etc/demo-topic.yml)
 
+Make sure you update the topic config with the correct location of the key file.
+
 ![](https://github.com/sanjuthomas/training-artifacts/blob/master/gcp/deploy-1.png)
 
 ![](https://github.com/sanjuthomas/training-artifacts/blob/master/gcp/deploy-2.png)
