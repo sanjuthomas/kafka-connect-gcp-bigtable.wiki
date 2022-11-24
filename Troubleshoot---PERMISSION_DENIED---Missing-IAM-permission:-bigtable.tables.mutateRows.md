@@ -25,8 +25,10 @@ Caused by: io.grpc.StatusRuntimeException: PERMISSION_DENIED: Access denied. Mis
 	at io.grpc.Status.asRuntimeException(Status.java:533)
 	... 24 more
 
-Make sure that the service account that you are using to connect to Bigtable got "Bigtable User" Role. 
+**Make sure that the service account that you are using to connect to Bigtable got "Bigtable User" Role. **
 
-Also, this error message is thrown when the project name is used instead of the project id. (a bug in the library)
+**Also, this error message is thrown when the project name is used instead of the project id. (a bug in the library)**
+
+
 
 
